@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mondrian Motel - SexShop</title>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #faf5f6;
+    color: #222;
+  }
+  header {
+    background: #6d0f2a;
+    color: #fff;
+    text-align: center;
+    padding: 28px 16px;
+  }
+  header h1 { margin: 0; font-size: 1.7rem; }
+  header p { margin: 6px 0 0; opacity: .85; font-size: 1rem; letter-spacing: .08em; }
+  main { max-width: 640px; margin: 0 auto; padding: 8px 16px 110px; }
+
+  /* Botões com capa, no topo */
+  .capas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 18px 0 8px;
+  }
+  .capa {
+    display: flex;
+    align-items: flex-end;
+    height: 120px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 700;
+    background-color: #6d0f2a;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,.18);
+  }
+  .capa:active { transform: scale(.98); }
+  .capa.apimentar { background-image: linear-gradient(rgba(0,0,0,.2), rgba(0,0,0,.65)), url("fotos/apimentar.jpg"); }
+  .capa.banho { background-image: linear-gradient(rgba(0,0,0,.2), rgba(0,0,0,.65)), url("fotos/banho%20relaxante.jpg"); }
+
+  h2 {
+    margin: 28px 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #6d0f2a;
+    color: #6d0f2a;
+    font-size: 1.2rem;
+    scroll-margin-top: 12px;
+  }
+  .topo {
+    display: block;
+    text-align: right;
+    margin: 6px 0 0;
+    font-size: .85rem;
+    color: #6d0f2a;
+    text-decoration: none;
+  }
+  .item {
+    display: flex;
+    gap: 12px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 10px 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,.08);
+  }
+  .item img {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+  .info { flex: 1; min-width: 0; }
+  .info h3 { margin: 0 0 4px; font-size: 1rem; }
+  .info p { margin: 0; font-size: .88rem; color: #555; }
+  .preco { margin-top: 6px; font-weight: 700; color: #6d0f2a; }
+  footer { text-align: center; font-size: .8rem; color: #777; padding: 0 16px 90px; }
+
+  /* Botão de chat fixo no canto inferior direito */
+  .chat {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: #1fa855;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1rem;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,.3);
+  }
+  .chat svg { width: 22px; height: 22px; fill: #fff; }
+  .chat:active { transform: scale(.97); }
+</style>
+</head>
+<body>
+
+<header id="topo">
+  <h1>Mondrian Motel</h1>
+  <p>SexShop</p>
+</header>
+
+<main>
+
+  <!-- Botões com capa: cada um leva para a seção correspondente -->
+  <nav class="capas">
+    <a class="capa apimentar" href="#apimentar">🌶️ Apimentar as coisas</a>
+    <a class="capa banho" href="#banho">Banho relaxante ✨🫧</a>
+  </nav>
+
+  <h2 id="apimentar">🌶️ Apimentar as coisas</h2>
+
+  <div class="item">
+    <img src="fotos/HC583%20hotball%20morango.jpg" alt="Hot Ball Morango" loading="lazy">
+    <div class="info">
+      <h3>Hot Ball Morango</h3>
+      <p>Feita de óleo de girassol e revestida por cápsula de gelatina comestível. Beijável, com aroma agradável de morango. Ao romper, libera um óleo lubrificante. Não agride o preservativo.</p>
+      <div class="preco">R$ 15,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC269%20powerblack%20hotball.jpg" alt="Hotball Power Black" loading="lazy">
+    <div class="info">
+      <h3>Hotball Power Black</h3>
+      <p>A cápsula de gelatina se rompe e libera óleo de canela, eucalipto e menta. Causa múltiplas sensações de aquecimento e refrescância intensa.</p>
+      <div class="preco">R$ 15,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC110%20gel%20morango.jpg" alt="Gel Morango" loading="lazy">
+    <div class="info">
+      <h3>Gel Morango</h3>
+      <p>Gel térmico aromatizado. Massageie e depois assopre: a sensação de aquecimento intensifica. Degustando, aquece ainda mais.</p>
+      <div class="preco">R$ 25,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC109%20gel%20chocolate.jpg" alt="Gel Chocolate" loading="lazy">
+    <div class="info">
+      <h3>Gel Chocolate</h3>
+      <p>Gel térmico aromatizado. Massageie e depois assopre: a sensação de aquecimento intensifica. Degustando, aquece ainda mais.</p>
+      <div class="preco">R$ 25,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC111%20menta%20gel.jpg" alt="Gel Menta" loading="lazy">
+    <div class="info">
+      <h3>Gel Menta</h3>
+      <p>Gel térmico aromatizado. Massageie e depois assopre: a sensação de aquecimento intensifica. Degustando, aquece ainda mais.</p>
+      <div class="preco">R$ 25,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC337%20gel%20power%20black.jpg" alt="Gel Power Black" loading="lazy">
+    <div class="info">
+      <h3>Gel Power Black</h3>
+      <p>Gel inovador para massagem corporal, com sabor e efeito único. Em contato com a pele aquece e, degustando, gela na boca.</p>
+      <div class="preco">R$ 25,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC103%20excitation.jpg" alt="Creme Excitation" loading="lazy">
+    <div class="info">
+      <h3>Creme Excitation</h3>
+      <p>Lubrificante que provoca suave aquecimento, favorecendo o aumento do apetite sexual e a excitação.</p>
+      <div class="preco">R$ 30,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC108%20delirium.jpg" alt="Creme Delirium" loading="lazy">
+    <div class="info">
+      <h3>Creme Delirium</h3>
+      <p>Lubrificante e excitante unissex que esquenta e esfria. Sensação alternada de aquecimento e refrescância, aumentando o desejo e o prazer.</p>
+      <div class="preco">R$ 30,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC102%20Hardelay.jpg" alt="Creme Hardelay" loading="lazy">
+    <div class="info">
+      <h3>Creme Hardelay</h3>
+      <p>Retarda a ejaculação, aumentando o tempo de relação.</p>
+      <div class="preco">R$ 30,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC159%20deep%20easy.jpg" alt="Creme Deep Easy" loading="lazy">
+    <div class="info">
+      <h3>Creme Deep Easy</h3>
+      <p>Estimulante afrodisíaco com vasodilatador, que aumenta o fluxo sanguíneo na região aplicada e a sensação de prazer, inibindo o desconforto na relação.</p>
+      <div class="preco">R$ 30,00</div>
+    </div>
+  </div>
+
+  <a class="topo" href="#topo">↑ Voltar ao topo</a>
+
+  <h2 id="banho">Banho relaxante ✨🫧</h2>
+
+  <div class="item">
+    <img src="fotos/HC704%20trufa%20lavanda.jpg" alt="Sais de Banho Lavanda" loading="lazy">
+    <div class="info">
+      <h3>Sais de Banho Lavanda</h3>
+      <p>Trufa de sais de banho efervescente com aroma de lavanda. Na hidromassagem, faz espuma e promove um banho relaxante.</p>
+      <div class="preco">R$ 38,00</div>
+    </div>
+  </div>
+
+  <div class="item">
+    <img src="fotos/HC703%20Trufa%20orquidea.jpg" alt="Sais de Banho Orquídea" loading="lazy">
+    <div class="info">
+      <h3>Sais de Banho Orquídea</h3>
+      <p>Trufa de sais de banho efervescente com aroma de orquídea. Na hidromassagem, faz espuma e promove um banho relaxante.</p>
+      <div class="preco">R$ 38,00</div>
+    </div>
+  </div>
+
+  <a class="topo" href="#topo">↑ Voltar ao topo</a>
+
+</main>
+
+<footer>Conteúdo para maiores de 18 anos. Valores sujeitos a alteração.</footer>
+
+<!-- Botão fixo de chat -->
+<a class="chat" href="https://wa.me/message/6X35AP2VEAO4H1" target="_blank" rel="noopener" aria-label="Falar no chat">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+  Chat
+</a>
+
+</body>
+</html>
